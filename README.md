@@ -1,8 +1,8 @@
 # Worklog Local Agent
 
-Dashboard: http://bigsoft.iptime.org:51120/
+Try Worklog: http://bigsoft.iptime.org:51120/
 
-**Turn Telegram work chats into daily journals — on your machine.**
+**Turn Telegram work chats into daily journals - on your machine.**
 
 Worklog collects messages from the Telegram chats you already use, archives attachments, and writes a structured daily journal with a local model. You get finished notes for the day, not another chat transcript to skim.
 
@@ -12,12 +12,12 @@ It runs where your data already is: your Telegram account session, your disk, an
 
 ## What it does
 
-- **Collect** — incrementally read selected work chats with your own Telegram user session (Telethon), not a bot sitting in every room.
-- **Archive** — store photos, documents, and other files by date and chat.
-- **Organize** — group a day’s messages in your timezone.
-- **Journal** — generate a markdown worklog with a local Ollama model (or swap the model via config).
-- **Dashboard** — browse journals, calendars, attachments, schedules, and share read-only links.
-- **Telegram assistant** — optional Bot API helper for asking about journals and kicking off generation from chat.
+- **Collect** - incrementally read selected work chats with your own Telegram user session (Telethon), not a bot sitting in every room.
+- **Archive** - store photos, documents, and other files by date and chat.
+- **Organize** - group a day’s messages in your timezone.
+- **Journal** - generate a markdown worklog with a local Ollama model (or swap the model via config).
+- **Dashboard** - browse journals, calendars, attachments, schedules, and share read-only links.
+- **Telegram assistant** - optional Bot API helper for asking about journals and kicking off generation from chat.
 
 ```
 Telegram chats → collect → archive → organize → journal (Ollama) → dashboard / share
@@ -105,7 +105,7 @@ Defaults target Korean journals (`journal.language: ko`) and `gemma4:e4b`; chang
 
 ## How a day gets written
 
-1. You (or a schedule) pick a date and generation mode — combined, per-room, or both.
+1. You (or a schedule) pick a date and generation mode - combined, per-room, or both.
 2. Worklog pulls new messages for watched chats, saves attachments, and builds the daily bundle.
 3. Ollama writes the journal sections you configured.
 4. The dashboard shows the result; share links stay read-only for recipients.
