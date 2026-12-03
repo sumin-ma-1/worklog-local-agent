@@ -1,5 +1,7 @@
 # Worklog Local Agent
 
+Dashboard: http://bigsoft.iptime.org:51120/
+
 **Turn Telegram work chats into daily journals — on your machine.**
 
 Worklog collects messages from the Telegram chats you already use, archives attachments, and writes a structured daily journal with a local model. You get finished notes for the day, not another chat transcript to skim.
